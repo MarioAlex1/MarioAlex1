@@ -1,133 +1,124 @@
-<div align="center">
-  <h1><code>0x4D4152494F</code> (Mário Alex)</h1>
-  <p>🚀 <i>Backend Developer & Offensive Security Enthusiast</i></p>
+ <div align="center">
 
+# MÁRIO ALEX
 
-  <p align="center">
-    <a href="https://portfolio-mrlx.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    &nbsp;
-  <p align="center">
-    <a href="https://www.linkedin.com/in/m%C3%A1rio-alex-7402732bb" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="mailto:alexxbarbosa662@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-  </p>
+**Backend Developer | Software Engineering | Infrastructure**
+
+Desenvolvimento de sistemas, APIs e infraestrutura.  
+Interesse em arquitetura de software, bancos de dados, automação e segurança.
+
+[Portfolio](https://portfolio-mrlx.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/m%C3%A1rio-alex-7402732bb) · [Email](mailto:alexxbarbosa662@gmail.com)
+
 </div>
 
 ---
 
-### 👤 $ whoami
+## Sobre
 
-```bash
-$ cat profile.json
-```
-```json
-{
-  "name": "Mário Alex",
-  "focus": ["Backend Web Development", "Offensive Security", "Infrastructure"],
-  "education": "ADS (Last Semester) @ IFCE - Campus Boa Viagem",
-  "languages_frameworks": ["TypeScript", "Java", "Python", "Django", "NestJS"],
-  "skills": ["Arquitetura Modular", "MVC em Camadas", "Virtual Machines", "CLI (Command Line)", "TDD", "Cypress", "Webhooks"],
-  "tech_pool": {
-    "databases": ["PostgreSQL", "Redis", "Firebase"],
-    "orms_query": ["Prisma", "TypeORM", "Django ORM"],
-    "security": ["JWT", "Google OAuth", "BCrypt", "Argon2"],
-    "devops_infra": ["Docker", "Virtual Machines", "Nginx", "GitHub Actions"]
-  },
-  "learning": [
-    "Clean/Hexagonal Architecture",
-    "Complex APIs & System Design",
-    "Linux & Infrastructure Hardening"
-  ]
-}
-```
+Sou estudante de Análise e Desenvolvimento de Sistemas no IFCE — Campus Boa Viagem, com foco em desenvolvimento Backend e engenharia de software.
 
----
+Tenho experiência no desenvolvimento de aplicações utilizando Python, Django, TypeScript e NestJS, trabalhando com APIs REST, modelagem de dados, integração entre serviços e testes automatizados.
 
-### 🛠️ Tech Stack & Tools
+Também atuo com infraestrutura e operação de aplicações, incluindo ambientes Docker, Linux, Nginx, PostgreSQL, pipelines de CI/CD e processos de implantação.
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,ts,nest,py,django,postgres,redis,prisma,bash,docker,nginx,laravel,php,git,github,jira&theme=dark" />
-  </a>
-</p>
+Gosto de compreender o funcionamento dos sistemas além do código: desde a modelagem e arquitetura até o deploy, monitoramento e resolução de problemas em produção.
 
-> **Core Competencies:** Desenvolvimento Web Backend | APIs RESTful & WebSockets | NestJS | TDD & Testes Automatizados (Cypress/Pytest/JUnit) | SOLID & Padrões Arquiteturais (Clean/Hexagonal) | Redis & Celery | Docker, Nginx & VMs | CLI & CI/CD (GitHub Actions) | Webhooks (Discord)
+Atualmente, busco aprofundar meus conhecimentos em arquitetura de software, bancos de dados, infraestrutura e segurança de aplicações.
 
----
+## Stack
 
-### 🚀 Featured Projects
+**Linguagens**
 
-#### 🥛 Gestão de Cadeia Produtiva `[Private]` `[Python/Django]`
-> API complexa desenvolvida em colaboração para automação e controle no setor agroindustrial.
-* **Foco Backend:** Arquitetura modular e lógica de negócios crítica.
-* **Status:** `[In Progress]`
+`Python` `TypeScript` `Java` `PHP` `C/C++`
 
-#### 🏋️ Integração Fitness `[Proprietary]` `[Node.js/TS/WS]`
-> Ecossistema escalável para comunicação e gestão de treinos.
-* **Real-time:** Implementação completa de WebSockets para atualizações de treino em tempo real.
-* **Status:** `[Completed]`
+**Backend**
 
-#### ✂️ Agendamento & Gestão `[Open Source]` `[Python/Django]`
-> API desenvolvida em dupla para automatizar reservas e fluxos de trabalho.
-* **DevOps/Quality:** Configuração inicial de ambiente, arquitetura, pipelines de CI/CD e testes com `Pytest`.
-* **Status:** `[In Progress]`
+`Django` `NestJS` `Node.js` `REST APIs` `WebSockets` `Celery`
 
-#### 📺 Catálogo de Mídias `[Academic]` `[React Native/Firebase]`
-> Aplicativo mobile para listagem e simulação de streaming.
-* **Status:** `[Completed]`
+**Banco de dados**
 
----
+`PostgreSQL` `Redis` `Firebase`
 
-### 💻 Technical Expertise (Hard Skills)
+**ORMs**
 
-* **Backend Web Development:** APIs robustas, performáticas e escaláveis utilizando os ecossistemas **`TypeScript`** (**`NestJS`** / Node.js), **`Python`** (**`Django`**) e **`Java`** (Maven). Integração de processamento assíncrono e tarefas em segundo plano com **`Celery`**, e comunicação em tempo real via **Websockets** e **Webhooks (Discord)**.
-* **Arquiteturas & Princípios:** Domínio prático de **Arquitetura Modular** e **Arquitetura MVC em Camadas**, além de padrões modernos como *Clean Architecture*, *Hexagonal Architecture* (Ports & Adapters) e *Domain-Driven Design (DDD)*. Forte adesão aos **princípios SOLID** e boas práticas de OOP para construir sistemas altamente modulares, sustentáveis e testáveis.
-* **Database & Cache:** Modelagem de bancos de dados relacionais (**`PostgreSQL`**), cache e armazenamento de dados em memória de alta performance com **`Redis`**, e integração com **`Firebase`**. Uso proficiente de ORMs como **`Prisma ORM`**, **`TypeORM`** e **`Django ORM`**.
-* **Quality Assurance & TDD:** Desenvolvimento orientado a testes com foco prático em **TDD (Test-Driven Development)**. Escrita de testes unitários, integração e testes de ponta a ponta (E2E) utilizando **`Cypress`**, `Pytest` e `JUnit`.
-* **DevOps & Infraestrutura:** Criação e gerenciamento de ambientes consistentes e isolados via **`Docker`** e **`Docker Compose`**, além do provisionamento e gerenciamento de **Máquinas Virtuais (VMs)**. Administração avançada de sistemas de arquivos, processos e permissões via **Linha de Comando (CLI)** em ambientes `Linux` (Debian/Ubuntu), automação de tarefas com scripts em **`Bash`**, configuração de servidores web e proxies reversos com **`Nginx`**, e pipelines de CI/CD via **`GitHub Actions`**.
-* **Cybersecurity & Low-level:** Autenticação e autorização seguras via **`JWT`** e fluxos de integração social (**`Google OAuth`**), hashing e segurança de senhas via **`BCrypt`** e **`Argon2`**, mentalidade *Security-by-Design* e hardening de sistemas Linux. Lógica estruturada em baixo nível com `C/C++`.
-* **Gestão de Projetos:** Organização de fluxos de desenvolvimento de software e agilidade utilizando ferramentas de produtividade como **`Jira`** e **`GitHub Projects`**.
+`Django ORM` `Prisma` `TypeORM`
 
----
+**Infraestrutura**
 
-### 🧠 Mindset & Soft Skills
+`Linux` `Docker` `Docker Compose` `Nginx` `Bash` `GitHub Actions`
 
-* **Mentalidade de Aprendizado & Curiosidade:** Foco em entender o "porquê" de cada tecnologia e os conceitos por trás das ferramentas.
-* **Pensamento Estruturado:** Organização de código focada em modularidade, escalabilidade e boas práticas (Herança vs Composição).
-* **Pragmatismo Técnico:** Foco em entregar software estável, funcional e otimizado que resolve problemas reais.
-* **Visão Sistêmica:** Integração nativa entre desenvolvimento backend, infraestrutura e segurança prática.
+**Qualidade e segurança**
+
+`Pytest` `Cypress` `JUnit` `JWT` `OAuth 2.0` `BCrypt` `Argon2`
+
+## Projetos em destaque
+
+### Leite do Futuro
+**Backend · Django · PostgreSQL · Docker · Firebase**
+
+Sistema de gestão da cadeia produtiva desenvolvido em colaboração com foco na organização e automação de processos do setor agroindustrial.
+
+- Desenvolvimento e manutenção de funcionalidades Backend.
+- Refatoração de estruturas de dados e relacionamentos geográficos.
+- Planejamento e execução de migração de dados do Firebase para PostgreSQL.
+- Desenvolvimento de rotinas de auditoria, validação e reconciliação de dados.
+- Administração de ambientes Docker e processos de deploy.
+- Investigação de problemas em produção e infraestrutura.
+
+### Sistema de Gestão e Integração Fitness
+**Node.js · TypeScript · WebSockets**
+
+Aplicação voltada à comunicação e gestão de atividades físicas.
+
+- Desenvolvimento de funcionalidades Backend.
+- Comunicação em tempo real utilizando WebSockets.
+- Integração entre serviços e gerenciamento de dados.
+
+### Sistema de Agendamento
+**Python · Django · Pytest · CI/CD**
+
+Sistema desenvolvido em equipe para gerenciamento de reservas e fluxos de trabalho.
+
+- Estruturação inicial do ambiente de desenvolvimento.
+- Organização da arquitetura da aplicação.
+- Configuração de pipelines de integração e entrega contínua.
+- Implementação de testes automatizados.
+
+### Catálogo de Mídias
+**React Native · Firebase**
+
+Aplicação mobile acadêmica para catalogação de conteúdos e simulação de uma plataforma de streaming.
 
 ---
 
-### 📊 GitHub Analytics
+## GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=MarioAlex1&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" height="170" alt="Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MarioAlex1&layout=compact&theme=dracula&hide_border=true" height="170" alt="Languages" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MarioAlex1&theme=dracula&hide_border=true" height="170" alt="Streak" />
-</p>
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MarioAlex1&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Statistics" />
 
-### 🎮 Contribution Snake Game
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MarioAlex1&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages" />
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarioAlex1/MarioAlex1/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarioAlex1/MarioAlex1/output/github-snake.svg" />
-    <img alt="GitHub Snake Animation" src="https://raw.githubusercontent.com/MarioAlex1/MarioAlex1/output/github-snake.svg" />
-  </picture>
-</p>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=MarioAlex1&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
+
+## Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarioAlex1/MarioAlex1/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarioAlex1/MarioAlex1/output/github-snake.svg" />
+  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/MarioAlex1/MarioAlex1/output/github-snake.svg" width="100%" />
+</picture>
+
+</div>
 
 ---
 
 <div align="center">
-  <code>Last system update: 2026-06-19 11:38:16 (UTC -3)</code>
+
+<sub>Construindo, testando, aprendendo e evoluindo.</sub>
+
 </div>
