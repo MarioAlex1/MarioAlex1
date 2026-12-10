@@ -53,7 +53,7 @@ $ cat profile.json
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,ts,nest,py,django,postgres,redis,prisma,bash,docker,nginx,githubactions,cypress,git,github,jira&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=nodejs,ts,nest,py,django,postgres,redis,prisma,bash,docker,nginx,laravel,php,git,github,jira&theme=dark" />
   </a>
 </p>
 
