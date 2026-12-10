@@ -17,23 +17,23 @@ Interesse em arquitetura de software, bancos de dados, automação e segurança.
 
 Sou estudante de Análise e Desenvolvimento de Sistemas no IFCE — Campus Boa Viagem, com foco em desenvolvimento Backend e engenharia de software.
 
-Tenho experiência no desenvolvimento de aplicações utilizando Python, Django, TypeScript e NestJS, trabalhando com APIs REST, modelagem de dados, integração entre serviços e testes automatizados.
+Tenho experiência no desenvolvimento de aplicações utilizando Python com Django, TypeScript com Node puro ou NestJS, PHP com Laravel trabalhando com APIs REST e aplicações completas, modelagem de dados, integração entre serviços e testes automatizados.
 
 Também atuo com infraestrutura e operação de aplicações, incluindo ambientes Docker, Linux, Nginx, PostgreSQL, pipelines de CI/CD e processos de implantação.
 
 Gosto de compreender o funcionamento dos sistemas além do código: desde a modelagem e arquitetura até o deploy, monitoramento e resolução de problemas em produção.
 
-Atualmente, busco aprofundar meus conhecimentos em arquitetura de software, bancos de dados, infraestrutura e segurança de aplicações.
+Atualmente, busco aprofundar meus conhecimentos em arquitetura de software, bancos de dados e infraestrutura.
 
 ## Stack
 
 **Linguagens**
 
-`Python` `TypeScript` `Java` `PHP` `C/C++`
+`Python` `TypeScript` `PHP`
 
 **Backend**
 
-`Django` `NestJS` `Node.js` `REST APIs` `WebSockets` `Celery`
+`Django` `NestJS` `Node.js` `REST APIs` `WebSockets` `Celery` `Laravel`
 
 **Banco de dados**
 
@@ -49,7 +49,7 @@ Atualmente, busco aprofundar meus conhecimentos em arquitetura de software, banc
 
 **Qualidade e segurança**
 
-`Pytest` `Cypress` `JUnit` `JWT` `OAuth 2.0` `BCrypt` `Argon2`
+`Pytest` `JWT` `OAuth 2.0` `Argon2`
 
 ## Projetos em destaque
 
